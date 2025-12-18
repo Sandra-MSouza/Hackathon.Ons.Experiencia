@@ -1,0 +1,78 @@
+🏆 Hackathon ONS 2025 — Projeto ONSights
+🔍 Sobre o Desafio
+
+Desenvolver soluções baseadas em Dados e Inteligência Artificial (IA) para o setor elétrico brasileiro.
+
+💡 Nosso Projeto — ONSights
+
+ONSights é um Chatbot para Insights Estratégicos sobre Geração de Energia no Brasil.
+
+A proposta surgiu para facilitar o acesso a informações complexas da ONS, permitindo que operadores e empresas consultem dados sobre geração de energia, restrições operacionais e informações meteorológicas de forma simples, rápida e inteligente.
+
+⚙️ O Problema
+
+O projeto ONSights foi criado para resolver desafios importantes do setor elétrico:
+
+Dificuldade na extração de insights do datalake da ONS.
+
+Existência de blindspots que dificultam a tomada de decisão.
+
+Processos lentos para obtenção de informações, reduzindo a eficiência dos operadores e empresas.
+
+🚀 Nossa Solução
+
+O ONSights é um assistente de IA em formato de chatbot, projetado para:
+
+Disponibilizar insights de forma acessível e imediata.
+
+Reduzir o volume de e-mails e requisições diretas de informação para a ONS.
+
+Apoiar decisões mais eficientes e baseadas em dados.
+
+🧩 Arquitetura da Solução
+
+O fluxo do ONSights funciona da seguinte forma:
+
+Interface de Chat: o usuário faz uma pergunta.
+
+N8N: a automação recebe e processa a solicitação.
+
+LLM (Leitura de Dicionários): interpreta o contexto da pergunta.
+
+LLM (Decisão e Query): decide como responder e gera uma query SQL.
+
+Supabase: armazena o histórico de conversas.
+
+LLM + Quickcharts: gera a resposta final, podendo incluir gráficos.
+
+Interface de Chat: exibe o resultado ao usuário.
+
+🧠 Tecnologias Utilizadas
+Categoria	Ferramentas
+Automação e Orquestração	N8N
+Inteligência Artificial	Modelos de Linguagem (LLM) - OpenAI
+Banco de Dados	Supabase (Postgres)
+Visualização de Dados	Quickcharts
+Documentação e Análise	Jupyter Notebooks
+
+🗂️ Estrutura do Projeto
+data/        → Datasets brutos, processados e externos  
+docs/        → Documentação e apresentação  
+notebooks/   → Notebooks de exploração e análise  
+src/         → Código-fonte e scripts  
+results/     → Resultados, visualizações e modelos
+
+👩🏻‍💻 Minha Contribuição
+
+Durante o desenvolvimento do ONSights, atuei com foco em tratamento e visualização de dados, realizando:
+
+Seleção e preparação dos datasets utilizados pelo agente de IA.
+
+Definição dos melhores gráficos e formatos visuais para as respostas do chatbot.
+
+Colaboração na montagem da apresentação final do projeto e na documentação técnica.
+
+🔒 Observação
+
+O repositório original é privado e pertence à ONS.
+Este repositório público tem como objetivo apresentar minha experiência, aprendizado e contribuição no Hackathon ONS 2025.
